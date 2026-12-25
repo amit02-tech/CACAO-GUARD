@@ -39,3 +39,5 @@ backend/models/*.pth
 .DS_Store
 Thumbs.db
 '@ | Set-Content -Path .gitignore -Encoding utf8
+# Local frontend API config (copy from config.example.js)
+frontend/src/config.js

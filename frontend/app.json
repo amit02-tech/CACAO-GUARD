@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Cacao Guard",
+    "slug": "cacao-guard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#123524"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cacaoguard.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Cacao Guard uses your camera to photograph crop leaves and pods for AI disease diagnosis.",
+        "NSPhotoLibraryUsageDescription": "Cacao Guard accesses your photo library so you can select leaf or pod photos for disease analysis."
+      }
+    },
+    "android": {
+      "package": "com.cacaoguard.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#123524"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Cacao Guard accesses your photo library so you can pick leaf or pod photos for AI disease diagnosis.",
+          "cameraPermission": "Cacao Guard uses your camera to scan crop leaves and pods for AI disease diagnosis."
+        }
+      ]
+    ]
+  }
+}
