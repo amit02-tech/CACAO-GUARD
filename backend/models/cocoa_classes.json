@@ -1,0 +1,21 @@
+{
+  "crop": "cocoa",
+  "class_names": [
+    "black_pod_rot",
+    "healthy",
+    "pod_borer"
+  ],
+  "best_val_acc": 0.9726,
+  "resize": 232,
+  "crop_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "crop": "black_pepper",
+  "class_names": [
+    "black_pepper_healthy",
+    "black_pepper_leaf_blight",
+    "black_pepper_slow_decline",
+    "black_pepper_yellow_mottle_virus"
+  ],
+  "best_val_acc": 1.0,
+  "resize": 232,
+  "crop_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}

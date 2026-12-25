@@ -1,0 +1,38 @@
+{
+  "class_names": [
+    "banana",
+    "cocoa",
+    "black_pepper",
+    "rubber",
+    "other_or_non_plant"
+  ],
+  "other_label": "other_or_non_plant",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "resize": 232,
+  "crop_size": 224,
+  "best_val_acc": 1.0,
+  "best_macro_recall": 1.0,
+  "per_class_val_recall": {
+    "banana": 1.0,
+    "cocoa": 1.0,
+    "black_pepper": 1.0,
+    "rubber": 1.0,
+    "other_or_non_plant": 1.0
+  },
+  "image_counts": {
+    "banana": 1000,
+    "cocoa": 1000,
+    "black_pepper": 871,
+    "rubber": 1000,
+    "other_or_non_plant": 662
+  }
+}

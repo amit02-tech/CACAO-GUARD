@@ -1,0 +1,262 @@
+{
+  "banana": {
+    "display_name": "Banana",
+    "diseases": {
+      "Healthy": {
+        "status": "healthy",
+        "advice": "Plant looks healthy. Continue regular drainage and canopy hygiene.",
+        "products": [],
+        "display_label_ml": "ആരോഗ്യകരമായ ചെടി",
+        "advice_ml": "ചെടി ആരോഗ്യകരമായി കാണപ്പെടുന്നു. കീടനാശിനി ആവശ്യമില്ല. കൃത്യമായ ഇടവേളകളിൽ ഇലകൾ നിരീക്ഷിക്കുകയും നല്ല നീർവാർച്ചയും ശുചിത്വവും ഉറപ്പാക്കുകയും ചെയ്യുക."
+      },
+      "Yellow and Black Sigatoka": {
+        "status": "treatable",
+        "advice": "Remove heavily spotted leaves and confirm the exact treatment schedule for your stage.",
+        "products": [
+          {
+            "id": "ban_01",
+            "name": "Pseudomonas fluorescens (1 kg)",
+            "type": "organic",
+            "price_inr": 180,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Kerala Co-op",
+            "name_ml": "സ്യൂഡോമോണാസ് ഫ്ലൂറസെൻസ്",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/ban_01.jpg"
+          },
+          {
+            "id": "ban_02",
+            "name": "Propiconazole 25% EC (250 ml)",
+            "type": "chemical",
+            "price_inr": 350,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Agri Store",
+            "name_ml": "പ്രോപികോണാസോൾ",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/ban_02.jpg"
+          }
+        ],
+        "display_label_ml": "സിഗടോക്ക ഇലപ്പുള്ളി രോഗം",
+        "advice_ml": "രോഗം ബാധിച്ച പഴയ ഇലകൾ വെട്ടി നശിപ്പിക്കുകയും തോട്ടത്തിൽ നല്ല വായുസഞ്ചാരവും നീർവാർച്ചയും ഉറപ്പാക്കുകയും ചെയ്യുക. ശുപാർശ ചെയ്യുന്ന മരുന്ന് ഉപയോഗിക്കുന്നതിന് മുമ്പ് ലേബൽ അളവും കൃഷിഭവൻ നിർദ്ദേശവും പരിശോധിക്കുക."
+      },
+      "Panama Disease": {
+        "status": "management_only",
+        "advice": "No chemical cure exists. Remove severely infected plants, improve drainage, and avoid replanting susceptible cultivars.",
+        "products": [
+          {
+            "id": "ban_03",
+            "name": "Trichoderma viride Bio-agent (1 kg)",
+            "type": "organic",
+            "price_inr": 160,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Kerala Co-op",
+            "name_ml": "ട്രൈക്കോഡെർമ വിറിഡെ",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/ban_03.jpg"
+          }
+        ],
+        "display_label_ml": "പനാമ രോഗം (വാട്ടരോഗം)",
+        "advice_ml": "ഇത് മണ്ണിൽ പടരുന്ന പൂപ്പൽ രോഗമായതിനാൽ രാസ ചികിത്സ ഫലപ്രദമല്ല. രോഗം ബാധിച്ച ചെടികൾ പിഴുതു നശിപ്പിക്കുക, ആ ഭാഗത്തെ മണ്ണ് നീക്കുക, ആരോഗ്യമുള്ള നടീൽ വസ്തുക്കളും ട്രൈക്കോഡെർമയും ഉപയോഗിച്ച് പ്രതിരോധിക്കുക."
+      },
+      "Cordana": {
+        "status": "treatable",
+        "advice": "Prune affected older leaves and improve air circulation around the canopy.",
+        "products": [
+          {
+            "id": "ban_04",
+            "name": "Mancozeb 75% WP (500 g)",
+            "type": "chemical",
+            "price_inr": 260,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Agri Store",
+            "name_ml": "മാങ്കോസെബ്",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/ban_04.jpg"
+          }
+        ],
+        "display_label_ml": "കോർഡാന ഇലപ്പുള്ളി രോഗം",
+        "advice_ml": "ഗുരുതരമായി ബാധിച്ച ഇലഭാഗങ്ങൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക. നനവ് കൂടാതെ നീർവാർച്ച മെച്ചപ്പെടുത്തുക. മരുന്ന് തളിക്കുന്നതിന് മുമ്പ് ഉൽപ്പന്ന ലേബൽ അല്ലെങ്കിൽ കൃഷിഭവൻ നിർദ്ദേശം പരിശോധിക്കുക."
+      }
+    },
+    "display_name_ml": "വാഴ"
+  },
+  "cocoa": {
+    "display_name": "Cocoa",
+    "diseases": {
+      "healthy": {
+        "status": "healthy",
+        "advice": "Pod/canopy looks healthy. Maintain shade regulation and drainage.",
+        "products": [],
+        "display_label_ml": "ആരോഗ്യകരമായ ചെടി",
+        "advice_ml": "ചെടി ആരോഗ്യകരമായി കാണപ്പെടുന്നു. കീടനാശിനി ആവശ്യമില്ല. കൃത്യമായ ഇടവേളകളിൽ ഇലകൾ നിരീക്ഷിക്കുകയും നല്ല നീർവാർച്ചയും ശുചിത്വവും ഉറപ്പാക്കുകയും ചെയ്യുക."
+      },
+      "black_pod_rot": {
+        "status": "treatable",
+        "advice": "Remove and destroy infected pods promptly and consider preventive spray before heavy rains.",
+        "products": [
+          {
+            "id": "coc_01",
+            "name": "Pseudomonas fluorescens Liquid (500 ml)",
+            "type": "organic",
+            "price_inr": 220,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Kerala Co-op",
+            "name_ml": "സ്യൂഡോമോണാസ് ഫ്ലൂറസെൻസ്",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/coc_01.jpg"
+          },
+          {
+            "id": "coc_02",
+            "name": "Copper Sulphate + Lime (Bordeaux Mix Kit)",
+            "type": "chemical",
+            "price_inr": 280,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Agri Store",
+            "name_ml": "ബോർഡോ മിശ്രിതം",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/coc_02.jpg"
+          }
+        ],
+        "display_label_ml": "കായ് ചീയൽ (ബ്ലാക്ക് പോഡ്) രോഗം",
+        "advice_ml": "രോഗം ബാധിച്ച കായ്കൾ ഉടൻ ശേഖരിച്ച് നശിപ്പിക്കുകയും തണൽ ക്രമീകരിച്ച് വായുസഞ്ചാരം വർദ്ധിപ്പിക്കുകയും ചെയ്യുക. മഴക്കാലത്ത് പ്രതിരോധ മരുന്ന് പ്രയോഗിക്കുന്നതിന് മുമ്പ് കൃഷിഭവൻ നിർദ്ദേശം തേടുക."
+      },
+      "pod_borer": {
+        "status": "treatable",
+        "advice": "Collect damaged pods and consult your local Krishi Bhavan for approved pest management.",
+        "products": [],
+        "display_label_ml": "കായ് തുരപ്പൻ പുഴു",
+        "advice_ml": "ബാധിച്ച കായ്കൾ ശേഖരിച്ച് നശിപ്പിക്കുകയും തോട്ടം വൃത്തിയായി സൂക്ഷിക്കുകയും ചെയ്യുക. നിയന്ത്രണ മാർഗ്ഗങ്ങൾ പ്രയോഗിക്കുന്നതിന് മുമ്പ് കൃഷിഭവൻ / ലേബൽ നിർദ്ദേശങ്ങൾ പാലിക്കുക."
+      }
+    },
+    "display_name_ml": "കൊക്കോ"
+  },
+  "black_pepper": {
+    "display_name": "Black Pepper",
+    "diseases": {
+      "black_pepper_healthy": {
+        "status": "healthy",
+        "advice": "Vine looks healthy. Maintain good drainage before monsoon.",
+        "products": [],
+        "display_label_ml": "ആരോഗ്യകരമായ ചെടി",
+        "advice_ml": "ചെടി ആരോഗ്യകരമായി കാണപ്പെടുന്നു. കീടനാശിനി ആവശ്യമില്ല. കൃത്യമായ ഇടവേളകളിൽ ഇലകൾ നിരീക്ഷിക്കുകയും നല്ല നീർവാർച്ചയും ശുചിത്വവും ഉറപ്പാക്കുകയും ചെയ്യുക."
+      },
+      "black_pepper_leaf_blight": {
+        "status": "treatable",
+        "advice": "Remove severely affected leaves, improve drainage and shade airflow, and confirm a suitable fungicide with your local Krishi Bhavan.",
+        "products": [],
+        "display_label_ml": "ദ്രുതവാട്ടം / ഇലചീയൽ രോഗം",
+        "advice_ml": "തോട്ടത്തിൽ നല്ല നീർവാർച്ച ഉറപ്പാക്കുകയും രോഗം ബാധിച്ച ഇലകളും വള്ളികളും നീക്കം ചെയ്യുകയും ചെയ്യുക. ജൈവ/രാസ പ്രതിരോധ മരുന്നുകൾ ഉപയോഗിക്കുന്നതിന് മുമ്പ് ലേബൽ അളവും കൃഷിഭവൻ നിർദ്ദേശവും പരിശോധിക്കുക."
+      },
+      "black_pepper_slow_decline": {
+        "status": "treatable",
+        "advice": "Improve soil drainage, apply organic mulch/bio-agents around the base, and inspect roots for nematodes.",
+        "products": [
+          {
+            "id": "pep_01",
+            "name": "Copper Oxychloride 50% WP (500 g)",
+            "type": "chemical",
+            "price_inr": 310,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Agri Store",
+            "name_ml": "കോപ്പർ ഓക്സിക്ലോറൈഡ്",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/pep_01.jpg"
+          }
+        ],
+        "display_label_ml": "സാവധാന വാട്ടരോഗം",
+        "advice_ml": "വേര് ഭാഗത്തെ നീർവാർച്ച മെച്ചപ്പെടുത്തുകയും ജൈവവളത്തോടൊപ്പം ട്രൈക്കോഡെർമ പോലുള്ള ജൈവ നിയന്ത്രണ മാർഗ്ഗങ്ങൾ ഉൾപ്പെടുത്തുകയും ചെയ്യുക. കൃത്യമായ അളവിനായി കൃഷിഭവനെ സമീപിക്കുക."
+      },
+      "black_pepper_yellow_mottle_virus": {
+        "status": "management_only",
+        "advice": "Viral infections generally have no chemical cure. Isolate or remove heavily infected vines, disinfect tools, and manage insect vectors with local officer guidance.",
+        "products": [],
+        "display_label_ml": "വൈറസ് രോഗം",
+        "advice_ml": "വൈറസ് രോഗത്തിന് നേരിട്ടുള്ള രാസ ചികിത്സയില്ല. രോഗം ബാധിച്ച ചെടികൾ പിഴുത് നശിപ്പിച്ച് മറ്റ് ചെടികളിലേക്ക് പകരുന്നത് തടയുക; കീടവാഹകരെ നിയന്ത്രിക്കുകയും രോഗരഹിത നടീൽ വസ്തുക്കൾ മാത്രം ഉപയോഗിക്കുകയും ചെയ്യുക."
+      }
+    },
+    "display_name_ml": "കുരുമുളക്"
+  },
+  "rubber": {
+    "display_name": "Rubber",
+    "diseases": {
+      "Healthy": {
+        "status": "healthy",
+        "advice": "Leaf looks healthy. Continue regular refoliation monitoring.",
+        "products": [],
+        "display_label_ml": "ആരോഗ്യകരമായ ചെടി",
+        "advice_ml": "ചെടി ആരോഗ്യകരമായി കാണപ്പെടുന്നു. കീടനാശിനി ആവശ്യമില്ല. കൃത്യമായ ഇടവേളകളിൽ ഇലകൾ നിരീക്ഷിക്കുകയും നല്ല നീർവാർച്ചയും ശുചിത്വവും ഉറപ്പാക്കുകയും ചെയ്യുക."
+      },
+      "Birds_eye": {
+        "status": "treatable",
+        "advice": "Provide shade for young/nursery plants and apply preventive spraying if spots increase.",
+        "products": [
+          {
+            "id": "rub_01",
+            "name": "Mancozeb 75% WP (500 g)",
+            "type": "chemical",
+            "price_inr": 260,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Agri Store",
+            "name_ml": "മാങ്കോസെബ്",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/rub_01.jpg"
+          }
+        ],
+        "display_label_ml": "Birds eye",
+        "advice_ml": "രോഗം ബാധിച്ച ഭാഗങ്ങൾ നീക്കം ചെയ്ത് ശുചിത്വവും നീർവാർച്ചയും ഉറപ്പാക്കുക. കൃത്യമായ രോഗനിർണ്ണയത്തിനും മരുന്നിന്റെ അളവിനുമായി അടുത്തുള്ള കൃഷിഭവനെ സമീപിക്കുക."
+      },
+      "Colletorichum": {
+        "status": "treatable",
+        "advice": "Collect fallen infected leaves and check with your local Rubber Board / Krishi Bhavan office for copper-free fungicide guidance if tapping is active.",
+        "products": [],
+        "display_label_ml": "Colletorichum",
+        "advice_ml": "രോഗം ബാധിച്ച ഭാഗങ്ങൾ നീക്കം ചെയ്ത് ശുചിത്വവും നീർവാർച്ചയും ഉറപ്പാക്കുക. കൃത്യമായ രോഗനിർണ്ണയത്തിനും മരുന്നിന്റെ അളവിനുമായി അടുത്തുള്ള കൃഷിഭവനെ സമീപിക്കുക."
+      },
+      "Corynespora": {
+        "status": "treatable",
+        "advice": "Monitor refoliation closely and consult your local Rubber Board / Krishi Bhavan office for recommended foliar control.",
+        "products": [],
+        "display_label_ml": "ഇലപ്പുള്ളി രോഗം",
+        "advice_ml": "രോഗം ബാധിച്ച ഇലകൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുകയും ചെടികൾക്കിടയിൽ വായുസഞ്ചാരം ഉറപ്പാക്കുകയും ചെയ്യുക. മരുന്ന് തളിക്കുന്നതിന് മുമ്പ് ഉൽപ്പന്ന ലേബൽ അല്ലെങ്കിൽ കൃഷിഭവൻ നിർദ്ദേശം പരിശോധിക്കുക."
+      },
+      "Pesta": {
+        "status": "treatable",
+        "advice": "Remove badly infected foliage, avoid plant stress, and verify approved control options with your local Rubber Board / Krishi Bhavan office.",
+        "products": [],
+        "display_label_ml": "Pesta",
+        "advice_ml": "രോഗം ബാധിച്ച ഭാഗങ്ങൾ നീക്കം ചെയ്ത് ശുചിത്വവും നീർവാർച്ചയും ഉറപ്പാക്കുക. കൃത്യമായ രോഗനിർണ്ണയത്തിനും മരുന്നിന്റെ അളവിനുമായി അടുത്തുള്ള കൃഷിഭവനെ സമീപിക്കുക."
+      },
+      "Powdery_mildew": {
+        "status": "treatable",
+        "advice": "Monitor tender refoliation shoots closely during humid periods.",
+        "products": [
+          {
+            "id": "rub_02",
+            "name": "Wettable Sulphur 80% WP (500 g)",
+            "type": "chemical",
+            "price_inr": 190,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Agri Store",
+            "name_ml": "Wettable Sulphur 80% WP (500 g)",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/rub_02.jpg"
+          },
+          {
+            "id": "rub_03",
+            "name": "Carbendazim 50% WP (250 g)",
+            "type": "chemical",
+            "price_inr": 240,
+            "dosage": "Verify pack label / Krishi Bhavan",
+            "vendor": "Sample Agri Store",
+            "name_ml": "കാർബെൻഡാസിം",
+            "dosage_ml": "ഉൽപ്പന്ന ലേബലിലെ അളവ് അല്ലെങ്കിൽ അടുത്തുള്ള കൃഷിഭവൻ / കേരള കാർഷിക സർവ്വകലാശാല നിർദ്ദേശം പരിശോധിക്കുക.",
+            "image_url": "/static/products/rub_03.jpg"
+          }
+        ],
+        "display_label_ml": "ചൂർണ്ണ പൂപ്പൽ രോഗം",
+        "advice_ml": "ആർദ്രത കുറയ്ക്കാനും സൂര്യപ്രകാശം ലഭിക്കാനും ശ്രദ്ധിക്കുക. പ്രതിരോധ/നിയന്ത്രണ മരുന്നുകൾ ഉപയോഗിക്കുന്നതിന് മുമ്പ് ലേബലിലെ അളവും കൃഷിഭവൻ നിർദ്ദേശവും പരിശോധിക്കുക."
+      }
+    },
+    "display_name_ml": "റബ്ബർ"
+  }
+}

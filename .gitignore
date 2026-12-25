@@ -1,0 +1,41 @@
+@'
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Expo frontend
+frontend/node_modules/
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+npm-debug.*
+yarn-error.*
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Training datasets (too large for GitHub)
+data/
+
+# Local runtime user, order, scan, and backup data
+backend/users.json
+backend/orders.json
+backend/scan_history.json
+backend/catalog.backup.json
+
+# Trained model weights (keep in GitHub Releases or Git LFS instead)
+backend/models/*.pt
+backend/models/*.pth
+
+# IDE & OS clutter
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Path .gitignore -Encoding utf8
